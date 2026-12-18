@@ -4,3 +4,8 @@ def fun():
 
 fun()
 print(x)
+
+
+
+Output:
+NameError: name 'x' is not defined
