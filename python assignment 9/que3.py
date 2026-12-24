@@ -1,3 +1,5 @@
+#write a program which accepts one number and prints square of that number.input:5,output:25
+
 def Square():
     num=int(input("Enter a number:"))
     result=num*num
