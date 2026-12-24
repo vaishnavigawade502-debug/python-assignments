@@ -1,3 +1,4 @@
+#write a program which contains ChkGreater() that accepts two numbers and prints the greater the number
 def ChkGreater():
     num1=int(input("Enter first number:"))
     num2=int(input("Enter second number:"))
