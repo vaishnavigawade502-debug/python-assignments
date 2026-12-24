@@ -1,3 +1,4 @@
+#write a program which accepts one number and prints sum of first N natural numbers
 def SumNatural(No):
     Sum = 0
 
