@@ -1,0 +1,18 @@
+#   Write a program which accepts a name from the user and displays the length of its name.
+
+def DisplayLength(Name):
+    print(len(Name))
+
+
+def main():
+    name = input("Enter your name: ")
+    DisplayLength(name)
+
+
+if __name__ == "__main__":
+    main()
+
+
+Output:
+Enter your name: vaishnavi
+9
